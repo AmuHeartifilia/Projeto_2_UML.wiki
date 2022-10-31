@@ -11,7 +11,7 @@
 | Criação de Conta | Passos |
 | ------------------- | ------------------- |
 | 1  | O ADM Master irá entrar no banco de dados com suas credenciais, inserir o cartão de acesso no dispositivo que salvará as informações do funcionário em questão e digitar a senha de segurança do local. |
-| 2  | No menu de opções, clique em selecionar "Gerenciamento de Usuários" |
+| 2  | No menu de opções, clique em "Gerenciamento de Usuários" |
 | 3  | No menu de opções, clique em "Novo Registro" |
 | 4  | Digite os dados necessários para a criação do novo usuário, sendo obrigatório a presença ou não de alguma permissão especifica.|
 | 5  | Clique em "Salvar" |
@@ -19,7 +19,7 @@
 | Atualização de Conta | Passos |
 | ------------------- | ------------------- |
 | 1  | O ADM Master irá entrar no banco de dados com suas credenciais, inserir o cartão de acesso no dispositivo que salvará as informações do funcionário em questão e digitar a senha de segurança do local. |
-| 2  | No menu de opções, clique em selecionar "Gerenciamento de Usuários" |
+| 2  | No menu de opções, clique em "Gerenciamento de Usuários" |
 | 3  | No menu de opções, clique em "Atualização de Conta" |
 | 4  | Altere os dados desejados. |
 | 5  | Clique em "Salvar" |
@@ -27,7 +27,7 @@
 | Exclusão de Conta | Passos |
 | ------------------- | ------------------- |
 | 1  | O ADM Master irá entrar no banco de dados com suas credenciais, inserir o cartão de acesso no dispositivo que salvará as informações do funcionário em questão e digitar a senha de segurança do local. |
-| 2  | No menu de opções, clique em selecionar "Gerenciamento de Usuários" |
+| 2  | No menu de opções, clique emr "Gerenciamento de Usuários" |
 | 3  | No menu de opções, clique em "Excluir Registro" |
 | 4  | Verifique as informações do usuário que serão excluídas. |
 | 5  | Clique em "Salvar" |
@@ -35,7 +35,7 @@
 | Dar Permissão ao Andar VIP | Passos |
 | ------------------- | ------------------- |
 | 1  | O ADM Master irá entrar no banco de dados com suas credenciais e senha de segurança do local. |
-| 2  | No menu de opções, clique em selecionar "Adicionar Permissão ao Andar VIP" |
+| 2  | No menu de opções, clique em "Adicionar Permissão ao Andar VIP" |
 | 3  | Preencha as informações necessárias do usuário em questão. |
 | 4  | Use a câmera acoplada ao equipamento para salvar as feições da pessoa. |
 | 5  | Clique em "Salvar" |
