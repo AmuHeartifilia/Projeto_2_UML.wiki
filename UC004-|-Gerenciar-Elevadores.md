@@ -3,7 +3,7 @@
 | Caso de Uso | Gerenciar Elevadores |
 | Sumário | Um funcionário decidirá se o elevador ficará inoperável ou não. |
 | Atores | ADM Master/Segurança/Manutenção |
-| Pré-condições | Possuir permissão de ADM Master/Segurança/Manutençã, e a senha de segurança. |
+| Pré-condições | Possuir permissão de ADM Master/Segurança/Manutenção, e a senha de segurança. |
 | Pós-condições | O elevador deverá respeitar os comandos dados.  |
 
 ## Fluxo Principal
