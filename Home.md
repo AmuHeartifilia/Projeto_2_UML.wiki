@@ -1,6 +1,6 @@
 # Projeto de Curso - 2
 
-## **Descrição**
+### **Descrição**
 Sua empresa foi contratada para modelar usando a UML um novo sistema para o controle de elevadores em uma rede de Hotéis.
 Os requisitos apresentados para este sistema estão listados na tabela abaixo.
 
