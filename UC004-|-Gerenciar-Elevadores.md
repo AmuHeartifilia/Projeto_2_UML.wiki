@@ -15,7 +15,7 @@
 | 3  | Preencha quais Elevadores serão gerenciados. |
 | 4  | Clique em "OK" |
 
-| Gerenciar Elevadores | Passos |
+| Retornar Elevadores | Passos |
 | ------------------- | ------------------- |
 | 1  | O funcionário irá entrar no banco de dados com suas credenciais e digitar a senha de segurança do local. |
 | 2  | No menu de opções, clique em selecionar "Gerenciar Elevadores" |
