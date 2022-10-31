@@ -19,5 +19,7 @@ Os requisitos apresentados para este sistema estão listados na tabela abaixo.
 12. Os elevadores devem possuir controle de carga máxima e, caso seja excedida a capacidade máxima de carga, o mesmo deve emitir um aviso e parar a operação até que a situação seja regularizada.
 13. Exibir Data/hora do último login dos usuários controladores.
 
-Os requisitos apresentados devem ser detalhados pela sua empresa conforme as boas práticas de levantamento de requisitos, uma vez que os responsáveis na empresa estão muito “ocupados” para definir os “detalhes” do sistema. Caso julguem necessário, alguns requisitos podem ser eliminados e outros podem ser adicionados, desde que de forma justificada, documentada e acordada com todos os membros da equipe.
+Os requisitos apresentados devem ser detalhados pela sua empresa conforme as boas práticas de levantamento de requisitos, uma vez que os responsáveis na empresa estão muito “ocupados” para definir os “detalhes” do sistema. 
+
+Caso julguem necessário, alguns requisitos podem ser eliminados e outros podem ser adicionados, desde que de forma justificada, documentada e acordada com todos os membros da equipe.
 
