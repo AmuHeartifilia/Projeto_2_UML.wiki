@@ -10,43 +10,43 @@
 
 
 
-|  | Processo 1         |
+|  | UC001         |
 | ----------- | ---------------------- |
 | Ator:       | ADM Master             |
 | Caso de Uso:| Gerenciar Usuários     | 
 | Descrição:  | O funcionário com permissão de ADM Master irá criar, atualizar ou deletar usuários e suas respectivas permissões.  |
 
-|  | Processo 2         |
+|  | UC002         |
 | ----------- | ------------------ |
 | Ator:       | ADM Master / Segurança           |
 | Caso de Uso:| Ativar modo de incêndio  | 
 | Descrição:  | Os funcionários com permissão irão ativar o modo de incêndio. |
 
-|  | Processo 3         |
+|  | UC003         |
 | ----------- | --------------------------------------------- |
 | Ator:       | ADM Master / Segurança                    |
 | Caso de Uso:| Ativar modo emergência  | 
 | Descrição:  |  Os funcionários com permissão irão ativar o modo de emergência. |
 
-|  | Processo 4               |
+|  | UC004               |
 | ----------- | ------------------------ |
 | Ator:       | ADM Master / Segurança / Manutenção         |
 | Caso de Uso:| Gerenciar Elevadores    | 
 | Descrição:  | Os funcionários irão gerenciar elevadores. |
 
-|  | Processo 5               |
+|  | UC005               |
 | ----------- | ------------------------ |
 | Ator:       | Usuário            |
 | Caso de Uso:| Seleção de Andar   | 
 | Descrição:  | O usuário irá selecionar o andar desejado e o elevador irá responder o chamado. |
 
-|  | Processo 6               |
+|  | UC006               |
 | ----------- | ------------------------ |
 | Ator:       | Usuário            |
 | Caso de Uso:| Acesso a Andares VIP          | 
 | Descrição:  | O usuário com dados cadastrados terá acesso, a partir do reconhecimento facial, à andares VIP. |
 
-|  | Processo 7               |
+|  | UC007               |
 | ----------- | ------------------------ |
 | Ator:       | Usuário             |
 | Caso de Uso:| Pedir Assistência    | 
