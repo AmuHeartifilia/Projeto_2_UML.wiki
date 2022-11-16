@@ -5,7 +5,7 @@
 https://imgur.com/oTcX2H1
 
 ## Classe Elevadores
-![diag_elevadores](https://user-images.githubusercontent.com/91508134/199503101-76a4d3c2-44e5-4e1c-a558-7786912d3f34.jpg)
+![diag_elevadores (1)](https://user-images.githubusercontent.com/91508134/202313322-ae9fb971-5ecc-4cd7-9f08-281120994f4d.jpg)
 
 ## Classe Logs
 ![dia_logs](https://user-images.githubusercontent.com/91508134/199503198-9671e7ce-1811-4113-8485-7e6d17dfe7ad.jpg)
