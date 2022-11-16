@@ -11,6 +11,6 @@
 ## UC005 - Seleção de Andar
 ![Diag_Seq_UC005](https://user-images.githubusercontent.com/91508134/199372967-81c90eff-4de2-4319-b4a7-7afdbc7aea69.jpg)
 ## UC006 - Acesso ao Andar VIP
-![Diag_Seq_UC006](https://user-images.githubusercontent.com/91508134/199372982-e862dfa8-d1bf-435b-a259-2345f7038d45.jpg)
+![Diag_Seq_UC006](https://user-images.githubusercontent.com/91508134/202315404-79e38ae7-768d-40af-9495-66a13160499f.jpg)
 ## UC007 - Pedir Assistência
 ![Diag_Seq_UC007](https://user-images.githubusercontent.com/91508134/199372995-ca66f743-cd8e-4dbf-a801-6e11cbdfb2e0.jpg)
