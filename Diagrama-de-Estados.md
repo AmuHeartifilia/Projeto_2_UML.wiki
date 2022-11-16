@@ -1,8 +1,8 @@
 
 ## Classe Sala_De_Comando
-![diag_sala_de_comando](https://user-images.githubusercontent.com/91508134/199503473-800b4dd5-0aa3-4e7a-90ea-03c1e6009f12.jpg)
+![diag_sala_de_comando (1)](https://user-images.githubusercontent.com/91508134/202312616-c36b6cef-4c22-48bf-857d-6882416ff4f3.jpg)
 
-https://imgur.com/a/bAA6Eeq
+https://imgur.com/oTcX2H1
 
 ## Classe Elevadores
 ![diag_elevadores](https://user-images.githubusercontent.com/91508134/199503101-76a4d3c2-44e5-4e1c-a558-7786912d3f34.jpg)
